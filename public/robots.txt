@@ -1,0 +1,11 @@
+# Served at https://aidigitalsmb.vercel.app/robots.txt
+#
+# Intended for deployment via v0.app -> Vercel, served from its own domain root.
+# `aidigitalsmb.vercel.app` is a placeholder domain following this project family's
+# naming convention — this project is NOT deployed to Vercel yet.
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://aidigitalsmb.vercel.app/sitemap-index.xml
